@@ -8,8 +8,8 @@ function signup(userName) {
   }
 }
 
-console.log(signup("sri"));       // User Already Registered, Please Login
-console.log(signup("newUser"));   // Signup Successful, Please Login
+console.log(signup("sri"));       
+console.log(signup("newUser"));   
 function login(userName, password) {
   let users = ["sri", "varshini", "admin"];
   if (!users.includes(userName)) {
@@ -21,6 +21,6 @@ function login(userName, password) {
   }
 }
 
-console.log(login("sri", "Emp@123"));     // Login Successful...
-console.log(login("sri", "wrongPass"));   // Wrong Password....
-console.log(login("guest", "Emp@123"));   // User Not Found, Please Signup
+console.log(login("sri", "Emp@123"));     
+console.log(login("sri", "wrongPass"));   
+console.log(login("guest", "Emp@123"));   
